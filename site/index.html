@@ -156,9 +156,9 @@
     </div>
 
     <section id="pirate-ui" aria-label="Pirate Strike project status">
-      <strong>☠ PIRATE STRIKE 3D</strong><small>Zero_Seven KiM Studio · Strategic Controls v0.3</small>
+      <strong>☠ PIRATE STRIKE 3D</strong><small>Zero_Seven KiM Studio · Island & Battle Alpha v0.4</small>
       <p id="asset-status">Loading original pirate assets…</p>
-      <p>Select a ship, then click open water to move. Ships float with the Gerstner waves. Online battle not connected yet.</p>
+      <p>Forest x2, wave buoyancy, ship avoidance and tactical attack alpha. Online server pending.</p>
       <div class="sound-row"><button type="button" data-sound="cannon1">Cannon 1</button><button type="button" data-sound="cannon2">Cannon 2</button><button type="button" data-sound="splash1">Splash 1</button><button type="button" data-sound="splash2">Splash 2</button></div>
     </section>
     <script>
@@ -166,6 +166,6 @@
         const sound = new Audio('./assets/audio/' + button.dataset.sound + '.mp3'); sound.volume = 0.6; sound.play().catch(console.warn);
       }));
     </script>
-  <script defer src="./game-v03.js"></script>
+  <script defer src="./pirate-v04.js"></script>
 </body>
 </html>

@@ -1,0 +1,1 @@
+v0.4.3: restores original island mesh size, rescales visible fleet and vegetation, removes Donkey GLB, and adds simple roaming motion for horse, husky and fox. GLBs contain Walk animations but skeletal gait is NOT wired in this update. Browser visual test required. Upload contents of site/ into repository site/, do not nest site/site. Delete old Donkey.glb from GitHub if present.

@@ -1,0 +1,1 @@
+Background music was not present in the supplied project files. To enable music, add your licensed track as site/assets/audio/music.mp3. Click Ambience once in the game to start audio (browser gesture requirement). Seagulls remain included.
